@@ -1,5 +1,174 @@
 [
  {
+  "id": "f345ba5786c944d2",
+  "title": "A Novel Biventricular Continuous-Flow Assist Device Combination Using the HeartMate 3 LVAD and DuoCor 2 RVAD.",
+  "authors": [
+   "Bernhardt AM",
+   "Al Assar Y",
+   "Schrage B",
+   "Volgmann C",
+   "Bax L",
+   "Berisha F",
+   "Grahn H",
+   "Budelmann T",
+   "Barten MJ",
+   "Heilmann TW",
+   "Tariparast A",
+   "Söffker G",
+   "Kluge S",
+   "Blankenberg S",
+   "Girdauskas E."
+  ],
+  "journal": "Artificial organs",
+  "publisher": "",
+  "published": "2026-12-04",
+  "year": 2026,
+  "doi": "10.1111/aor.70295",
+  "url": "https://doi.org/10.1111/aor.70295",
+  "source": "europepmc",
+  "categories": [
+   "Continuous Flow Synthesis"
+  ],
+  "tags": [
+   "Continuous Flow"
+  ],
+  "relevance_score": 46,
+  "affiliations": [],
+  "added": "2026-12-05"
+ },
+ {
+  "id": "75e502d5bdc103f6",
+  "title": "Greener Catalytic Process for the Sustainable Epoxidation of 1,5-Hexadiene in a Continuous Flow Reactor: Process Optimization Using Response Surface Methodology",
+  "authors": [
+   "Md Masud Rana Bhuiyan",
+   "Peter A. G. Cormack",
+   "Basudeb Saha"
+  ],
+  "journal": "ACS Omega",
+  "publisher": "American Chemical Society",
+  "published": "2026-12-04",
+  "year": 2026,
+  "doi": "10.1021/acsomega.6c08761",
+  "url": "https://doi.org/10.1021/acsomega.6c08761",
+  "source": "openalex",
+  "categories": [
+   "Reactor Engineering & Design",
+   "Process Intensification",
+   "Catalysis in Flow"
+  ],
+  "tags": [
+   "Continuous Flow",
+   "Flow Chemistry",
+   "Flow Rate",
+   "Flow Reactor",
+   "Heterogeneous Catalyst",
+   "Process Intensification"
+  ],
+  "relevance_score": 84,
+  "affiliations": [
+   "Lancaster University",
+   "University of Strathclyde"
+  ],
+  "added": "2026-12-05"
+ },
+ {
+  "id": "1f5640935468e1a8",
+  "title": "Mass and Charge Transport Modeling, Multiphysics Scaling, and Architectural Design in Electrochemical Batteries: A Comprehensive Review",
+  "authors": [
+   "Hong-Bin Sun",
+   "Ruixin Li"
+  ],
+  "journal": "Energies",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "published": "2026-12-04",
+  "year": 2026,
+  "doi": "10.3390/en19235901",
+  "url": "https://doi.org/10.3390/en19235901",
+  "source": "openalex",
+  "categories": [
+   "Gas-Liquid & Multiphase Flow",
+   "Scale-up & Numbering-up"
+  ],
+  "tags": [
+   "Continuous Flow",
+   "Gas-Liquid",
+   "Scale-up"
+  ],
+  "relevance_score": 51,
+  "affiliations": [
+   "Northeastern University"
+  ],
+  "added": "2026-12-05"
+ },
+ {
+  "id": "df5c65bbb6c4ef07",
+  "title": "Process intensification of bisphenol F synthesis in a continuous‐flow microreactor: Kinetics of reaction pathways",
+  "authors": [
+   "Simeng Liu",
+   "Shunkai Xia",
+   "Xude Yu",
+   "Zhicheng Tian",
+   "Jianhong Xu",
+   "Zhuo Chen"
+  ],
+  "journal": "AIChE Journal",
+  "publisher": "Wiley",
+  "published": "2026-12-03",
+  "year": 2026,
+  "doi": "10.1002/aic.70786",
+  "url": "https://doi.org/10.1002/aic.70786",
+  "source": "openalex",
+  "categories": [
+   "Microreactors & Microfluidics",
+   "Process Intensification",
+   "Modeling & Kinetics"
+  ],
+  "tags": [
+   "Flow Microreactor",
+   "Kinetic Modeling",
+   "Microreactor",
+   "Process Intensification"
+  ],
+  "relevance_score": 81,
+  "affiliations": [
+   "Tsinghua University"
+  ],
+  "added": "2026-12-05"
+ },
+ {
+  "id": "9aacc5fc2da9228f",
+  "title": "Reconfigurable Patterned Lubricant-Infused Surface Based on Switchable Wettability for Transport of Underwater Bubbles",
+  "authors": [
+   "Li Zhang",
+   "Tao Liu",
+   "Kang Lei",
+   "Shibo Wu",
+   "Yapeng Xu",
+   "Cuihe Ma",
+   "Shenzhen Ding",
+   "Fengyou Xue"
+  ],
+  "journal": "Langmuir",
+  "publisher": "American Chemical Society",
+  "published": "2026-12-03",
+  "year": 2026,
+  "doi": "10.1021/acs.langmuir.6c06085",
+  "url": "https://doi.org/10.1021/acs.langmuir.6c06085",
+  "source": "openalex",
+  "categories": [
+   "Microreactors & Microfluidics"
+  ],
+  "tags": [
+   "Microfluidics",
+   "Microreactor"
+  ],
+  "relevance_score": 42,
+  "affiliations": [
+   "Northeastern University"
+  ],
+  "added": "2026-12-05"
+ },
+ {
   "id": "5d14763c4f7a8c5a",
   "title": "Optimization of Laccase-Mediated Azo Dye Degradation Using a Reusable Biocatalyst.",
   "authors": [
@@ -22,6 +191,83 @@
   "relevance_score": 42,
   "affiliations": [],
   "added": "2026-12-04"
+ },
+ {
+  "id": "4246aef32fac4d2c",
+  "title": "CO2 Hydrogenation to Methanol Using Copper Catalysts Supported on UiO-66 and UiO-66-Derived ZrO2",
+  "authors": [
+   "Zonggao Hu",
+   "Nicholas F. Dummer",
+   "Kieran J. Aggett",
+   "David John Morgan",
+   "Thomas E. Davies",
+   "Layal Halawy",
+   "Bruce C. Gates",
+   "Michael Bowker",
+   "Stuart H. Taylor",
+   "Graham John Hutchings"
+  ],
+  "journal": "ACS Catalysis",
+  "publisher": "American Chemical Society",
+  "published": "2026-12-03",
+  "year": 2026,
+  "doi": "10.1021/acscatal.6c07148",
+  "url": "https://doi.org/10.1021/acscatal.6c07148",
+  "source": "openalex",
+  "categories": [
+   "Reactor Engineering & Design",
+   "Catalysis in Flow",
+   "Process Intensification"
+  ],
+  "tags": [
+   "Flow Reactor",
+   "Hydrogenation",
+   "Productivity"
+  ],
+  "relevance_score": 57,
+  "affiliations": [
+   "Cardiff University",
+   "University of California, Davis"
+  ],
+  "added": "2026-12-05"
+ },
+ {
+  "id": "2152a6a520f419ec",
+  "title": "Droplet microfluidics: remodeling diagnostic paradigms through miniaturization and digitization for ultrasensitive clinical detection",
+  "authors": [
+   "Junhao Xu",
+   "Ruxia Han",
+   "Zhengyang Liu",
+   "Yixuan Cai",
+   "Ying Li",
+   "Bangshun He"
+  ],
+  "journal": "npj Biosensing",
+  "publisher": "Springer Science+Business Media",
+  "published": "2026-12-03",
+  "year": 2026,
+  "doi": "10.1038/s44328-026-00121-x",
+  "url": "https://doi.org/10.1038/s44328-026-00121-x",
+  "source": "openalex",
+  "categories": [
+   "Microreactors & Microfluidics"
+  ],
+  "tags": [
+   "Droplet",
+   "Droplet Microfluidics",
+   "Microfluidics",
+   "Microreactor"
+  ],
+  "relevance_score": 60,
+  "affiliations": [
+   "Nanjing First Hospital",
+   "Nanjing Medical University",
+   "Nanjing University of Chinese Medicine",
+   "China Pharmaceutical University",
+   "Peking University People's Hospital",
+   "Hubei University of Chinese Medicine"
+  ],
+  "added": "2026-12-05"
  },
  {
   "id": "cb061a6b8cabb7bc",
