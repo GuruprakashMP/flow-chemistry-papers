@@ -1,5 +1,42 @@
 [
  {
+  "id": "f990186b34026826",
+  "title": "Clinical Experience Using Drug-Calibrated Dilute Thrombin Time for Monitoring Bivalirudin in Pediatric Paracorporeal Ventricular Assist Devices.",
+  "authors": [
+   "David M Newland",
+   "Sarah J Lowry",
+   "Erin L Albers",
+   "Stephanie Church",
+   "Cristina Figueroa Villalba",
+   "Christina Hartje-Dunn",
+   "Borah J Hong",
+   "Mehreen S Iqbal",
+   "Mariska S Kemna",
+   "Yuk M Law",
+   "Jiawen Liu",
+   "Nabiha H Saifee",
+   "Nina Srour",
+   "Irene Wei",
+   "Bethany Wisotzkey"
+  ],
+  "journal": "Artificial organs",
+  "publisher": "",
+  "published": "2026-12-11",
+  "year": 2026,
+  "doi": "10.1111/aor.70300",
+  "url": "https://doi.org/10.1111/aor.70300",
+  "source": "pubmed",
+  "categories": [
+   "Continuous Flow Synthesis"
+  ],
+  "tags": [
+   "Continuous Flow"
+  ],
+  "relevance_score": 42,
+  "affiliations": [],
+  "added": "2026-12-12"
+ },
+ {
   "id": "ed85273dec9f6228",
   "title": "Atomic-to-system design of single-atom catalysts for Fenton-like oxidation: linking active-site coordination, interfacial pathways and structured reactors.",
   "authors": [
@@ -28,6 +65,40 @@
   "relevance_score": 60,
   "affiliations": [],
   "added": "2026-12-11"
+ },
+ {
+  "id": "c48900e83d8f09fb",
+  "title": "Continuous Flow Direct Synthesis of Sulfonamides by Reaction of Organometallic Derivatives With Sulfinylamine Reagent t ‐BuONSO",
+  "authors": [
+   "Davide Gariboldi",
+   "Eleonora Colombo",
+   "Valerio Chiroli",
+   "Daniele De Zani",
+   "Maurizio Benaglia"
+  ],
+  "journal": "Advanced Synthesis & Catalysis",
+  "publisher": "Wiley",
+  "published": "2026-12-11",
+  "year": 2026,
+  "doi": "10.1002/adsc.70928",
+  "url": "https://doi.org/10.1002/adsc.70928",
+  "source": "openalex",
+  "categories": [
+   "Multistep & Telescoped Synthesis"
+  ],
+  "tags": [
+   "Continuous Flow",
+   "Flow Rate",
+   "Grignard",
+   "Organolithium",
+   "Residence Time",
+   "Telescoped Reaction"
+  ],
+  "relevance_score": 92,
+  "affiliations": [
+   "University of Milan"
+  ],
+  "added": "2026-12-12"
  },
  {
   "id": "af7a58f17a62315c",
@@ -61,6 +132,120 @@
   "added": "2026-12-11"
  },
  {
+  "id": "8f629e43ee24226d",
+  "title": "Enabling high-turnover methanol-to-syngas reforming",
+  "authors": [
+   "Andreas Bonde",
+   "Gabriel M. F. Batista",
+   "Michal Gurský",
+   "Clemens Kaußler",
+   "Troels Skrydstrup"
+  ],
+  "journal": "Nature Communications",
+  "publisher": "Nature Portfolio",
+  "published": "2026-12-11",
+  "year": 2026,
+  "doi": "10.1038/s41467-026-80269-2",
+  "url": "https://doi.org/10.1038/s41467-026-80269-2",
+  "source": "openalex",
+  "categories": [
+   "Reactor Engineering & Design",
+   "Process Intensification"
+  ],
+  "tags": [
+   "Continuous Flow",
+   "Flow Reactor",
+   "Productivity"
+  ],
+  "relevance_score": 58,
+  "affiliations": [
+   "Aarhus University",
+   "Novo Nordisk Foundation",
+   "Slovak University of Technology in Bratislava"
+  ],
+  "added": "2026-12-12"
+ },
+ {
+  "id": "2de08d7c96f6efae",
+  "title": "Biorelevant in vitro release testing for parenteral nanoformulations: a strategic framework integrating biomolecular, hemodynamic, and thermodynamic constraints.",
+  "authors": [
+   "Jain P",
+   "Kaur G."
+  ],
+  "journal": "International journal of pharmaceutics",
+  "publisher": "",
+  "published": "2026-12-11",
+  "year": 2026,
+  "doi": "10.1016/j.ijpharm.2026.127773",
+  "url": "https://doi.org/10.1016/j.ijpharm.2026.127773",
+  "source": "europepmc",
+  "categories": [
+   "Continuous Flow Synthesis"
+  ],
+  "tags": [
+   "Continuous Flow"
+  ],
+  "relevance_score": 42,
+  "affiliations": [],
+  "added": "2026-12-12"
+ },
+ {
+  "id": "184164d122935a4d",
+  "title": "A pyridyl-benzimidazole iron(II) photocatalyst for solar-driven photocyclization in a quantum-dot luminescent solar concentrator flow reactor",
+  "authors": [
+   "Mohammad Bashiri",
+   "Sara Fakhraee",
+   "Mona Hosseini-Sarvari"
+  ],
+  "journal": "Journal of Materials Science",
+  "publisher": "Springer Science+Business Media",
+  "published": "2026-12-11",
+  "year": 2026,
+  "doi": "10.1007/s10853-026-14281-8",
+  "url": "https://doi.org/10.1007/s10853-026-14281-8",
+  "source": "openalex",
+  "categories": [
+   "Reactor Engineering & Design"
+  ],
+  "tags": [
+   "Flow Reactor"
+  ],
+  "relevance_score": 40,
+  "affiliations": [
+   "Shiraz University",
+   "Payame Noor University"
+  ],
+  "added": "2026-12-12"
+ },
+ {
+  "id": "1078baf3a0429097",
+  "title": "Green Pharmaceutical Manufacturing: Recent Innovations and Future Perspectives",
+  "authors": [
+   "Saloni Dhakulkar",
+   "Swapnil Yeul"
+  ],
+  "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+  "publisher": "European Organization for Nuclear Research",
+  "published": "2026-12-11",
+  "year": 2026,
+  "doi": "10.5281/zenodo.25086714",
+  "url": "https://doi.org/10.5281/zenodo.25086714",
+  "source": "openalex",
+  "categories": [
+   "Continuous Manufacturing & Pharma",
+   "In-line Analysis & PAT"
+  ],
+  "tags": [
+   "Continuous Manufacturing",
+   "Flow Chemistry",
+   "PAT",
+   "Pharma Manufacturing"
+  ],
+  "relevance_score": 82,
+  "affiliations": [],
+  "added": "2026-12-12"
+ },
+ {
   "id": "f3c5c3162eacaa3e",
   "title": "Self-floating chitosan-g-C₃N₄/boron nitride hydrogel as an interfacial photocatalytic microreactor for visible-light hydrogen evolution.",
   "authors": [
@@ -82,6 +267,29 @@
   "relevance_score": 40,
   "affiliations": [],
   "added": "2026-12-11"
+ },
+ {
+  "id": "e5e42fc11b424e37",
+  "title": "Unifying Dynamical Systems and Generative Grammar",
+  "authors": [
+   "Wanhong HUANG"
+  ],
+  "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+  "publisher": "European Organization for Nuclear Research",
+  "published": "2026-12-10",
+  "year": 2026,
+  "doi": "10.17613/z5mvz-1qc13",
+  "url": "https://doi.org/10.17613/z5mvz-1qc13",
+  "source": "openalex",
+  "categories": [
+   "Continuous Flow Synthesis"
+  ],
+  "tags": [
+   "Continuous Flow"
+  ],
+  "relevance_score": 42,
+  "affiliations": [],
+  "added": "2026-12-12"
  },
  {
   "id": "d097ebafd3eff028",
@@ -204,6 +412,37 @@
    "Nevşehir Hacı Bektaş Veli University"
   ],
   "added": "2026-12-11"
+ },
+ {
+  "id": "8b614db42eabcca6",
+  "title": "Electron-asymmetric FeN 0.0324 and Fe 3 C dual sites drive self-sustaining electron cycling for non-radical peroxymonosulfate activation.",
+  "authors": [
+   "Niu J",
+   "Xiong Q",
+   "Sun J",
+   "Wang Z",
+   "Tang M",
+   "Pan Z",
+   "Han G."
+  ],
+  "journal": "Water research",
+  "publisher": "",
+  "published": "2026-12-10",
+  "year": 2026,
+  "doi": "10.1016/j.watres.2026.127516",
+  "url": "https://doi.org/10.1016/j.watres.2026.127516",
+  "source": "europepmc",
+  "categories": [
+   "Flow Photochemistry"
+  ],
+  "tags": [
+   "Continuous Flow",
+   "Oxidation",
+   "Singlet Oxygen"
+  ],
+  "relevance_score": 45,
+  "affiliations": [],
+  "added": "2026-12-12"
  },
  {
   "id": "8b372b167d39e343",
@@ -406,6 +645,60 @@
    "Ben-Gurion University of the Negev"
   ],
   "added": "2026-12-11"
+ },
+ {
+  "id": "a6afee37878a3530",
+  "title": "Hierarchically porous amidoxime-functionalized MOF-808 aerogel microreactors for selective uranium extraction from seawater via synergistic coordination",
+  "authors": [
+   "Muhammad Asim",
+   "Bhupendra Kumar Singh",
+   "Seokju Hong",
+   "Woochul Song",
+   "Wooyong Um"
+  ],
+  "journal": "Journal of Hazardous Materials",
+  "publisher": "Elsevier BV",
+  "published": "2026-12-09",
+  "year": 2026,
+  "doi": "10.1016/j.jhazmat.2026.144483",
+  "url": "https://doi.org/10.1016/j.jhazmat.2026.144483",
+  "source": "openalex",
+  "categories": [
+   "Microreactors & Microfluidics"
+  ],
+  "tags": [
+   "Microreactor"
+  ],
+  "relevance_score": 40,
+  "affiliations": [
+   "Pohang University of Science and Technology"
+  ],
+  "added": "2026-12-12"
+ },
+ {
+  "id": "a62fd6a98b72f42b",
+  "title": "Breakthrough Curve Analysis of Evans Blue Adsorption by KOH-Treated Durian Husk: Application to Dye Wastewater Treatment",
+  "authors": [
+   "Shakirah Abd Wahab Sha'arani",
+   "A. A. Basirun"
+  ],
+  "journal": "Journal of Biochemistry, Microbiology and Biotechnology",
+  "publisher": "",
+  "published": "2026-12-09",
+  "year": 2026,
+  "doi": "10.54987/jobimb.v14i2.900",
+  "url": "https://doi.org/10.54987/jobimb.v14i2.900",
+  "source": "semanticscholar",
+  "categories": [
+   "Continuous Flow Synthesis"
+  ],
+  "tags": [
+   "Continuous Flow",
+   "Flow Rate"
+  ],
+  "relevance_score": 48,
+  "affiliations": [],
+  "added": "2026-12-12"
  },
  {
   "id": "9aefa9ca6cda13c9",
