@@ -86,6 +86,106 @@
   "added": "2026-12-16"
  },
  {
+  "id": "1067cb81938617f8",
+  "title": "The History of the Swiss Flow Chemistry Network",
+  "authors": [
+   "Claudio Battilocchio",
+   "Roger E. Marti",
+   "Franccesca Paradisi",
+   "Nina Hartrampf",
+   "Agnieszka Ładosz",
+   "Benjamin R. Martin",
+   "Christophe Allemann",
+   "Jean-Philippe Krieger"
+  ],
+  "journal": "CHIMIA International Journal for Chemistry",
+  "publisher": "Swiss Chemical Society",
+  "published": "2026-12-16",
+  "year": 2026,
+  "doi": "10.2533/chimia.2026.861",
+  "url": "https://doi.org/10.2533/chimia.2026.861",
+  "source": "openalex",
+  "categories": [
+   "Continuous Flow Synthesis"
+  ],
+  "tags": [
+   "Flow Chemistry"
+  ],
+  "relevance_score": 46,
+  "affiliations": [
+   "Syngenta (Switzerland)",
+   "School of Engineering and Architecture of Fribourg",
+   "University of Bern",
+   "Massachusetts Institute of Technology",
+   "Novartis (Switzerland)",
+   "University of Zurich"
+  ],
+  "added": "2026-12-16"
+ },
+ {
+  "id": "00436e9ddace6b9f",
+  "title": "Chemo-Cellular Synthesis of the Prenylated Flavonoid Icaritin.",
+  "authors": [
+   "Kun He",
+   "Hongchang Tian",
+   "Xiao He",
+   "Yuzhen Ding",
+   "Yahan Liang",
+   "Xueqian Wang",
+   "Yaoxin Li",
+   "Ruibing Chen",
+   "Lei Zhang"
+  ],
+  "journal": "Journal of the American Chemical Society",
+  "publisher": "",
+  "published": "2026-12-16",
+  "year": 2026,
+  "doi": "10.1021/jacs.6c19195",
+  "url": "https://doi.org/10.1021/jacs.6c19195",
+  "source": "pubmed",
+  "categories": [
+   "Reactor Engineering & Design"
+  ],
+  "tags": [
+   "Continuous Flow",
+   "Flow Reactor"
+  ],
+  "relevance_score": 58,
+  "affiliations": [],
+  "added": "2026-12-16"
+ },
+ {
+  "id": "fbd482fb8d9d5028",
+  "title": "Coacervates of Single Amino Acid Derivative Act as Micro‐Reactors En Route Their Supramolecular Assembly Into Nanotubes",
+  "authors": [
+   "Ravindra Vishwakarma",
+   "Ashmad Kumar Nayak",
+   "Reetik Chib",
+   "Aditya Prasun",
+   "Tarun Kumar Sahu",
+   "Tridib K. Sarma"
+  ],
+  "journal": "Angewandte Chemie",
+  "publisher": "Wiley",
+  "published": "2026-12-15",
+  "year": 2026,
+  "doi": "10.1002/ange.6151671",
+  "url": "https://doi.org/10.1002/ange.6151671",
+  "source": "openalex",
+  "categories": [
+   "Microreactors & Microfluidics"
+  ],
+  "tags": [
+   "Droplet",
+   "Microreactor"
+  ],
+  "relevance_score": 40,
+  "affiliations": [
+   "Indian Institute of Technology Indore"
+  ],
+  "added": "2026-12-16"
+ },
+ {
   "id": "e06c08da6353435d",
   "title": "Dynamic Reconstruction of a Nickel-Zinc Metal-Organic Framework Drives Synergistic Aminoxyl/Iodine-Mediated Electrocatalytic Ammoxidation of Alcohols to Nitriles.",
   "authors": [
@@ -153,6 +253,34 @@
   "added": "2026-12-16"
  },
  {
+  "id": "a174df11c212985b",
+  "title": "Physics-informed features and Monte Carlo dose-estimate reliability in surrogate models of microreactor shielding: code and data",
+  "authors": [
+   "Yuri Cabral Cordeiro",
+   "Camylla Soares Koswoski",
+   "Wallace Nunes",
+   "João Vitor Mendes da Silva"
+  ],
+  "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+  "publisher": "European Organization for Nuclear Research",
+  "published": "2026-12-15",
+  "year": 2026,
+  "doi": "10.5281/zenodo.25249306",
+  "url": "https://doi.org/10.5281/zenodo.25249306",
+  "source": "openalex",
+  "categories": [
+   "Microreactors & Microfluidics"
+  ],
+  "tags": [
+   "Microreactor"
+  ],
+  "relevance_score": 46,
+  "affiliations": [
+   "Military Institute of Engineering"
+  ],
+  "added": "2026-12-16"
+ },
+ {
   "id": "7ff8c5c3547c3783",
   "title": "Holey Carbon Nitride-Supported Palladium Nanostructures: Unlocking High-Performance Catalysis for Quinoline Hydrogenation.",
   "authors": [
@@ -206,6 +334,95 @@
   "tags": [
    "Microfluidic Synthesis",
    "Microfluidics"
+  ],
+  "relevance_score": 42,
+  "affiliations": [],
+  "added": "2026-12-16"
+ },
+ {
+  "id": "1c0d7aea18ca508d",
+  "title": "Shelf-Stable 3-Thiocresyl-Prop-1-Enyl (TCP) Glycosyl Donors in Oligosaccharide Synthesis Enabled by Continuous-Flow Method.",
+  "authors": [
+   "Deepak Kushwaha",
+   "Narayanaswamy Jayaraman"
+  ],
+  "journal": "Chemistry (Weinheim an der Bergstrasse, Germany)",
+  "publisher": "",
+  "published": "2026-12-15",
+  "year": 2026,
+  "doi": "10.1002/chem.72009",
+  "url": "https://doi.org/10.1002/chem.72009",
+  "source": "pubmed",
+  "categories": [
+   "Reactor Engineering & Design"
+  ],
+  "tags": [
+   "Coil Reactor",
+   "Continuous Flow",
+   "Residence Time"
+  ],
+  "relevance_score": 67,
+  "affiliations": [],
+  "added": "2026-12-16"
+ },
+ {
+  "id": "116c59378d5721f2",
+  "title": "Telescoping Photochemical Trifluoromethylation and Asymmetric Transfer Hydrogenation for Synthesis of Chiral β-Trifluoromethyl Alcohols",
+  "authors": [
+   "Yuanyuan Zhu",
+   "Mingyang Liu",
+   "Qixing Liu",
+   "Sensheng Liu",
+   "Haifeng Zhou"
+  ],
+  "journal": "The Journal of Organic Chemistry",
+  "publisher": "American Chemical Society",
+  "published": "2026-12-15",
+  "year": 2026,
+  "doi": "10.1021/acs.joc.6c02658",
+  "url": "https://doi.org/10.1021/acs.joc.6c02658",
+  "source": "openalex",
+  "categories": [
+   "Multistep & Telescoped Synthesis",
+   "Catalysis in Flow"
+  ],
+  "tags": [
+   "Hydrogenation",
+   "Telescoping"
+  ],
+  "relevance_score": 51,
+  "affiliations": [
+   "China Three Gorges University"
+  ],
+  "added": "2026-12-16"
+ },
+ {
+  "id": "fe1424d97f05f87a",
+  "title": "Water-Mediated Processing Enables Robust Parahydrophobic Laser-Induced Graphene",
+  "authors": [
+   "Alaa M. Abdou",
+   "Hassan A. Mahmoud",
+   "Moaz Kattoah",
+   "Nimer Wehbe",
+   "Valentina E. Musteata",
+   "Yaping Zhang",
+   "Majed A. Alrefae",
+   "Sigurdur T. Thoroddsen",
+   "Gilles Lubineau"
+  ],
+  "journal": "arXiv",
+  "publisher": "arXiv",
+  "published": "2026-12-14",
+  "year": 2026,
+  "doi": "",
+  "url": "http://arxiv.org/abs/2612.23220v1",
+  "source": "arxiv",
+  "categories": [
+   "Microreactors & Microfluidics"
+  ],
+  "tags": [
+   "Droplet",
+   "Microreactor"
   ],
   "relevance_score": 42,
   "affiliations": [],
@@ -399,6 +616,38 @@
   "added": "2026-12-16"
  },
  {
+  "id": "29460f8861f3dca4",
+  "title": "EFFECT OF CIRCULATION FREQUENCY ON THE MASS TRANSFER COEFFICIENT IN A LIQUID-LIQUID MICROREACTOR",
+  "authors": [
+   "Veronika V. Romanova",
+   "Rufat Abiev"
+  ],
+  "journal": "",
+  "publisher": "",
+  "published": "2026-12-14",
+  "year": 2026,
+  "doi": "10.68788/conferencearticle_6b2117d3ea3f05.63598022",
+  "url": "https://doi.org/10.68788/conferencearticle_6b2117d3ea3f05.63598022",
+  "source": "openalex",
+  "categories": [
+   "Microreactors & Microfluidics",
+   "Gas-Liquid & Multiphase Flow"
+  ],
+  "tags": [
+   "Capillary",
+   "Liquid-Liquid",
+   "Microreactor",
+   "Slug Flow"
+  ],
+  "relevance_score": 67,
+  "affiliations": [
+   "Russian Academy of Sciences",
+   "Institute for Analytical Instrumentation",
+   "St. Petersburg State Technological Institute"
+  ],
+  "added": "2026-12-16"
+ },
+ {
   "id": "2153f00b4adbd5ec",
   "title": "Photocatalytic Alkylative Formyloxylation of Olefins Enables a Radical Grignard-Type Disconnection",
   "authors": [
@@ -461,6 +710,41 @@
    "The University of Tokyo",
    "Monash University"
   ],
+  "added": "2026-12-16"
+ },
+ {
+  "id": "0c28426fb31e4472",
+  "title": "Novel 8,13-disubstituted berberine derivatives against influenza a (H1N1) virus: Microfluidic synthesis, antiviral activity and computational study.",
+  "authors": [
+   "F Amirdzhanov",
+   "A Zagrebaev",
+   "O Burov",
+   "B Protsenko",
+   "V Zarubaev",
+   "K Onasenko",
+   "D Molodtsov",
+   "M Mokliak",
+   "E Prazdnova",
+   "A Guda",
+   "A Soldatov"
+  ],
+  "journal": "Bioorganic chemistry",
+  "publisher": "",
+  "published": "2026-12-14",
+  "year": 2026,
+  "doi": "10.1016/j.bioorg.2026.110913",
+  "url": "https://doi.org/10.1016/j.bioorg.2026.110913",
+  "source": "pubmed",
+  "categories": [
+   "Microreactors & Microfluidics"
+  ],
+  "tags": [
+   "Microfluidic Synthesis",
+   "Microfluidics",
+   "Oxidation"
+  ],
+  "relevance_score": 58,
+  "affiliations": [],
   "added": "2026-12-16"
  },
  {
