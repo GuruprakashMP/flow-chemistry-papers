@@ -86,6 +86,136 @@
   "added": "2026-12-16"
  },
  {
+  "id": "ae6b360835cf7440",
+  "title": "Strategies for enhancing transport phenomena in batch-to-continuous transformations",
+  "authors": [
+   "Vinicius Luis dos Santos"
+  ],
+  "journal": "King Abdullah University of Science and Technology Repository (King Abdullah University of Science and Technology)",
+  "publisher": "King Abdullah University of Science and Technology",
+  "published": "2026-12-16",
+  "year": 2026,
+  "doi": "10.25781/kaust-610e2",
+  "url": "https://doi.org/10.25781/kaust-610e2",
+  "source": "openalex",
+  "categories": [
+   "Process Intensification",
+   "Reactor Engineering & Design"
+  ],
+  "tags": [
+   "3D-Printed Reactor",
+   "Continuous Flow",
+   "Process Intensification",
+   "RTD",
+   "Residence Time"
+  ],
+  "relevance_score": 66,
+  "affiliations": [
+   "King Abdullah University of Science and Technology"
+  ],
+  "added": "2026-12-17"
+ },
+ {
+  "id": "726dc204444013da",
+  "title": "Ultra-Extended Comprehensive Scientific Review: Deep Eutectic Solvents (DES) - The Green Frontier",
+  "authors": [
+   "Basim F. Aldhalimy",
+   "Hanaa khazal Alkhaqani",
+   "Mansour Bayati",
+   "Ammar M. Ali"
+  ],
+  "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+  "publisher": "European Organization for Nuclear Research",
+  "published": "2026-12-16",
+  "year": 2026,
+  "doi": "10.5281/zenodo.25268270",
+  "url": "https://doi.org/10.5281/zenodo.25268270",
+  "source": "openalex",
+  "categories": [
+   "Continuous Flow Synthesis"
+  ],
+  "tags": [
+   "Flow Chemistry"
+  ],
+  "relevance_score": 42,
+  "affiliations": [],
+  "added": "2026-12-17"
+ },
+ {
+  "id": "6053af1741852c29",
+  "title": "Programmed Dopant Distribution via Flow Chemistry Stabilizes Cu2O Frameworks for C2+ Selective CO2 Reduction",
+  "authors": [
+   "Dongyong Kim",
+   "Heeju Moon",
+   "Nari Kweon",
+   "Taekyung Kim",
+   "Hyun Dong Jung",
+   "Hionsuck Baik",
+   "Seoin Back",
+   "Kwangyeol Lee"
+  ],
+  "journal": "ACS Nano",
+  "publisher": "American Chemical Society",
+  "published": "2026-12-16",
+  "year": 2026,
+  "doi": "10.1021/acsnano.6c19353",
+  "url": "https://doi.org/10.1021/acsnano.6c19353",
+  "source": "openalex",
+  "categories": [
+   "Continuous Flow Synthesis"
+  ],
+  "tags": [
+   "Flow Chemistry"
+  ],
+  "relevance_score": 40,
+  "affiliations": [
+   "Korea University",
+   "Sogang University",
+   "Korea Basic Science Institute",
+   "Ewha Womans University",
+   "Korea Institute of Science and Technology"
+  ],
+  "added": "2026-12-17"
+ },
+ {
+  "id": "55dc83665d5376bb",
+  "title": "Allylic C(sp3)−H Arylation Enabled by Photoinduced HAT/Nickel Dual Catalysis in Continuous Flow",
+  "authors": [
+   "Xiaofang Li",
+   "Xinyu Tan",
+   "Yu Chen",
+   "Hong Zhang",
+   "Zhiming Hao",
+   "Bencan Tang",
+   "Tao Wu",
+   "Zhenghui Wen"
+  ],
+  "journal": "ACS Catalysis",
+  "publisher": "American Chemical Society",
+  "published": "2026-12-16",
+  "year": 2026,
+  "doi": "10.1021/acscatal.6c07170",
+  "url": "https://doi.org/10.1021/acscatal.6c07170",
+  "source": "openalex",
+  "categories": [
+   "Flow Photochemistry",
+   "Microreactors & Microfluidics"
+  ],
+  "tags": [
+   "Continuous Flow",
+   "Flow Microreactor",
+   "Flow Photochemistry",
+   "Microreactor",
+   "Residence Time"
+  ],
+  "relevance_score": 78,
+  "affiliations": [
+   "Yongjiang Laboratory",
+   "University of Nottingham Ningbo China"
+  ],
+  "added": "2026-12-17"
+ },
+ {
   "id": "1067cb81938617f8",
   "title": "The History of the Swiss Flow Chemistry Network",
   "authors": [
@@ -312,6 +442,38 @@
   "relevance_score": 45,
   "affiliations": [],
   "added": "2026-12-16"
+ },
+ {
+  "id": "527c087737d99505",
+  "title": "Can intelligent sensors transform microplastic monitoring in aquatic environments? Emerging technologies, analytical challenges and aquatic applications.",
+  "authors": [
+   "Srinath Ravi",
+   "Randeep Singh",
+   "Kamal Das",
+   "Rohit Kumar Verma",
+   "Saikat Sinha Ray"
+  ],
+  "journal": "RSC advances",
+  "publisher": "",
+  "published": "2026-12-15",
+  "year": 2026,
+  "doi": "10.1039/d6ra09991b",
+  "url": "https://doi.org/10.1039/d6ra09991b",
+  "source": "pubmed",
+  "categories": [
+   "Self-Optimization & Machine Learning",
+   "In-line Analysis & PAT",
+   "Microreactors & Microfluidics"
+  ],
+  "tags": [
+   "Continuous Flow",
+   "Machine Learning",
+   "Microfluidics",
+   "Real-Time Monitoring"
+  ],
+  "relevance_score": 57,
+  "affiliations": [],
+  "added": "2026-12-17"
  },
  {
   "id": "4d3350654644010c",
@@ -587,6 +749,32 @@
   "relevance_score": 42,
   "affiliations": [],
   "added": "2026-12-14"
+ },
+ {
+  "id": "73becdf43afab7aa",
+  "title": "Review of continuous-flow methodology for the synthesis of fluorinated molecules: recent advances and applications",
+  "authors": [
+   "Peng Qi",
+   "Peng Liu"
+  ],
+  "journal": "Tetrahedron Letters",
+  "publisher": "Elsevier BV",
+  "published": "2026-12-14",
+  "year": 2026,
+  "doi": "10.1016/j.tetlet.2026.156345",
+  "url": "https://doi.org/10.1016/j.tetlet.2026.156345",
+  "source": "openalex",
+  "categories": [
+   "Continuous Flow Synthesis"
+  ],
+  "tags": [
+   "Continuous Flow"
+  ],
+  "relevance_score": 40,
+  "affiliations": [
+   "Henan Academy of Sciences"
+  ],
+  "added": "2026-12-17"
  },
  {
   "id": "516bf6dd12284b17",
