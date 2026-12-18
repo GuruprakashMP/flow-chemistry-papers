@@ -57,6 +57,131 @@
   "added": "2026-12-16"
  },
  {
+  "id": "ebb7956505207394",
+  "title": "Tailoring defect engineering and porosity of Zr-BTC via precursor ratio modulation under fixed modulator conditions for enhanced nerve agent simulant detoxification.",
+  "authors": [
+   "Manh B Nguyen",
+   "Pham Thi Lan",
+   "Giang T T Pham",
+   "Nguyen Duc Hai",
+   "Hoa T Vu",
+   "Nguyen Ngoc Tien",
+   "Pham Tung Son",
+   "Nguyen Xuan Toan",
+   "Le Van Dung",
+   "Huan V Doan"
+  ],
+  "journal": "RSC advances",
+  "publisher": "",
+  "published": "2026-12-17",
+  "year": 2026,
+  "doi": "10.1039/d6ra10191g",
+  "url": "https://doi.org/10.1039/d6ra10191g",
+  "source": "pubmed",
+  "categories": [
+   "Process Intensification"
+  ],
+  "tags": [
+   "Continuous Flow",
+   "Residence Time",
+   "Space-Time Yield"
+  ],
+  "relevance_score": 60,
+  "affiliations": [],
+  "added": "2026-12-18"
+ },
+ {
+  "id": "d3889222b762133a",
+  "title": "The landscape of CO2 hydrogenation: Exploring diverse reaction pathways and current catalytic systems",
+  "authors": [
+   "Mohammed Ahmed Sanhoob",
+   "Hamid Zentou",
+   "Hwei Voon Lee",
+   "Abdullah A. AlZahrani",
+   "Basiru O. Yusuf",
+   "Joon Ching Juan",
+   "Saheed Adewale Ganiyu"
+  ],
+  "journal": "Journal of CO2 Utilization",
+  "publisher": "Elsevier BV",
+  "published": "2026-12-17",
+  "year": 2026,
+  "doi": "10.1016/j.jcou.2026.103650",
+  "url": "https://doi.org/10.1016/j.jcou.2026.103650",
+  "source": "openalex",
+  "categories": [
+   "Microreactors & Microfluidics",
+   "Catalysis in Flow"
+  ],
+  "tags": [
+   "Hydrogenation",
+   "Microreactor",
+   "Supported Catalyst"
+  ],
+  "relevance_score": 51,
+  "affiliations": [
+   "University of Malaya",
+   "King Fahd University of Petroleum and Minerals",
+   "Umm al-Qura University"
+  ],
+  "added": "2026-12-18"
+ },
+ {
+  "id": "60ea615fd30805a6",
+  "title": "GPU-Based Monte Carlo Neutron Transport on Unstructured Meshes in the PRAGMA Code",
+  "authors": [
+   "Jaeuk Im",
+   "Namjae Choi",
+   "Sung Joon Kwon",
+   "Han Gyu Joo",
+   "Yeon Sang Jung"
+  ],
+  "journal": "Nuclear Science and Engineering",
+  "publisher": "Taylor & Francis",
+  "published": "2026-12-17",
+  "year": 2026,
+  "doi": "10.1080/00295639.2026.2763963",
+  "url": "https://doi.org/10.1080/00295639.2026.2763963",
+  "source": "openalex",
+  "categories": [
+   "Microreactors & Microfluidics"
+  ],
+  "tags": [
+   "Microreactor"
+  ],
+  "relevance_score": 42,
+  "affiliations": [
+   "Seoul National University",
+   "Korea Atomic Energy Research Institute"
+  ],
+  "added": "2026-12-18"
+ },
+ {
+  "id": "4ccbcff96fcd3239",
+  "title": "Progress in the controllable synthesis of quantum dots and the tuning of their luminescence performance",
+  "authors": [
+   "Wei Li"
+  ],
+  "journal": "Advances in Engineering Innovation",
+  "publisher": "",
+  "published": "2026-12-17",
+  "year": 2026,
+  "doi": "10.54254/2977-3903/2026.40163",
+  "url": "https://doi.org/10.54254/2977-3903/2026.40163",
+  "source": "openalex",
+  "categories": [
+   "Scale-up & Numbering-up"
+  ],
+  "tags": [
+   "Continuous Flow",
+   "Flow Synthesis",
+   "Scale-up"
+  ],
+  "relevance_score": 64,
+  "affiliations": [],
+  "added": "2026-12-18"
+ },
+ {
   "id": "f9f8e29f3c70d84d",
   "title": "Automatic Fabrication-Ready Design Generation for Pressure-and Flow-Constrained Microfluidic Systems",
   "authors": [
@@ -114,6 +239,36 @@
    "King Abdullah University of Science and Technology"
   ],
   "added": "2026-12-17"
+ },
+ {
+  "id": "982bdd9ef2a5a5cf",
+  "title": "Continuous flow peroxides removal from D-limonene on CSTR reactor using ferrous sulphate as a de-peroxidizing agent",
+  "authors": [
+   "Okorochenkov SA."
+  ],
+  "journal": "",
+  "publisher": "",
+  "published": "2026-12-16",
+  "year": 2026,
+  "doi": "10.21203/rs.3.rs-11511696/v1",
+  "url": "https://doi.org/10.21203/rs.3.rs-11511696/v1",
+  "source": "europepmc",
+  "categories": [
+   "Reactor Engineering & Design",
+   "Continuous Manufacturing & Pharma",
+   "Process Intensification",
+   "Scale-up & Numbering-up"
+  ],
+  "tags": [
+   "CSTR",
+   "Continuous Flow",
+   "Process Development",
+   "Scale-up",
+   "Throughput"
+  ],
+  "relevance_score": 67,
+  "affiliations": [],
+  "added": "2026-12-18"
  },
  {
   "id": "726dc204444013da",
@@ -283,6 +438,47 @@
   "relevance_score": 58,
   "affiliations": [],
   "added": "2026-12-16"
+ },
+ {
+  "id": "fdbe82065d1c5cd1",
+  "title": "Flow-rate-modulated microfluidic synthesis of hollow FeCoNi-LDH nanocages with tunable stoichiometry for electrocatalytic oxygen evolution",
+  "authors": [
+   "Ziran Ye",
+   "Yan Zhang",
+   "Jinru Guo",
+   "Weilin Wan",
+   "Shaoqing Wang",
+   "Shilong Lü",
+   "Shanhua He",
+   "Yaochan Zhang",
+   "Peng Shen",
+   "Xiaolei Hu",
+   "Jian Li",
+   "Mingjia Zhi",
+   "Bo Yan"
+  ],
+  "journal": "Chemical Engineering Journal",
+  "publisher": "Elsevier BV",
+  "published": "2026-12-15",
+  "year": 2026,
+  "doi": "10.1016/j.cej.2026.185385",
+  "url": "https://doi.org/10.1016/j.cej.2026.185385",
+  "source": "openalex",
+  "categories": [
+   "Microreactors & Microfluidics"
+  ],
+  "tags": [
+   "Microfluidic Synthesis",
+   "Microfluidics"
+  ],
+  "relevance_score": 55,
+  "affiliations": [
+   "Zhejiang University of Technology",
+   "Xinjiang Institute of Engineering",
+   "State Key Laboratory of Silicon Materials",
+   "Zhejiang University"
+  ],
+  "added": "2026-12-18"
  },
  {
   "id": "fbd482fb8d9d5028",
@@ -500,6 +696,33 @@
   "relevance_score": 42,
   "affiliations": [],
   "added": "2026-12-16"
+ },
+ {
+  "id": "28d5ef028770bbbc",
+  "title": "A CPW-Based Microwave Metasurface Sensor for Quantification of S. cerevisiae Concentration With Continuous-Flow Feasibility Demonstration",
+  "authors": [
+   "Saiqa Imtiaz",
+   "Amjad Bajes Khalil",
+   "A. Çetin",
+   "I. Al-Naib"
+  ],
+  "journal": "IEEE Sensors Journal",
+  "publisher": "",
+  "published": "2026-12-15",
+  "year": 2026,
+  "doi": "10.1109/jsen.2026.3748383",
+  "url": "https://doi.org/10.1109/JSEN.2026.3748383",
+  "source": "semanticscholar",
+  "categories": [
+   "Process Intensification"
+  ],
+  "tags": [
+   "Continuous Flow",
+   "Productivity"
+  ],
+  "relevance_score": 46,
+  "affiliations": [],
+  "added": "2026-12-18"
  },
  {
   "id": "1c0d7aea18ca508d",
@@ -934,6 +1157,41 @@
   "relevance_score": 58,
   "affiliations": [],
   "added": "2026-12-16"
+ },
+ {
+  "id": "dc04eff51b6a67d1",
+  "title": "H2O2 photosynthesis promoted by dual electric fields in sulfur-doped poly(heptazine imide)/poly(triazine imide) homojunctions.",
+  "authors": [
+   "Yuqi Cao",
+   "Ao Luo",
+   "Huan Cai",
+   "Jieyu Shen",
+   "Xiang Liu",
+   "Yirong Feng",
+   "Xin Yuan",
+   "Wei He",
+   "Yongfa Zhu",
+   "Kai Guo"
+  ],
+  "journal": "Journal of hazardous materials",
+  "publisher": "",
+  "published": "2026-12-13",
+  "year": 2026,
+  "doi": "10.1016/j.jhazmat.2026.144510",
+  "url": "https://doi.org/10.1016/j.jhazmat.2026.144510",
+  "source": "pubmed",
+  "categories": [
+   "Reactor Engineering & Design",
+   "Gas-Liquid & Multiphase Flow"
+  ],
+  "tags": [
+   "Flow Reactor",
+   "Gas-Liquid",
+   "Oxidation"
+  ],
+  "relevance_score": 48,
+  "affiliations": [],
+  "added": "2026-12-18"
  },
  {
   "id": "92700a3a4f8e5f00",
