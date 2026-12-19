@@ -26,6 +26,73 @@
   "added": "2026-12-16"
  },
  {
+  "id": "fa5b4d4fecb312ae",
+  "title": "High-Fidelity Multiphysics Modeling of a Gas-Cooled Microreactor Within the MOOSE Ecosystem",
+  "authors": [
+   "Yinbin Miao",
+   "Ahmed Amin E. Abdelhameed",
+   "Yan Cao",
+   "Yiqi Yu",
+   "Soon Kyu Lee",
+   "Kun Mo",
+   "Nicolas Stauff",
+   "Christopher Matthews",
+   "Emily R. Shemon"
+  ],
+  "journal": "Nuclear Science and Engineering",
+  "publisher": "Taylor & Francis",
+  "published": "2026-12-18",
+  "year": 2026,
+  "doi": "10.1080/00295639.2026.2777012",
+  "url": "https://doi.org/10.1080/00295639.2026.2777012",
+  "source": "openalex",
+  "categories": [
+   "Microreactors & Microfluidics"
+  ],
+  "tags": [
+   "Microreactor",
+   "Steady State"
+  ],
+  "relevance_score": 44,
+  "affiliations": [
+   "Argonne National Laboratory",
+   "Los Alamos National Laboratory"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "6dee071d81c86845",
+  "title": "Nickel-Based Electrocatalytic Systems for the Conversion of Organic Molecules: From Electrode Design to Process Engineering",
+  "authors": [
+   "Jonas Massaneiro",
+   "Tainá Cristina Martins",
+   "Hannah Izabel Sauer",
+   "Victoria Carraro Bernardes Silva",
+   "Diogo Silva Pellosi",
+   "Márcio Vidotti"
+  ],
+  "journal": "Processes",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "published": "2026-12-18",
+  "year": 2026,
+  "doi": "10.3390/pr14244131",
+  "url": "https://doi.org/10.3390/pr14244131",
+  "source": "openalex",
+  "categories": [
+   "Scale-up & Numbering-up"
+  ],
+  "tags": [
+   "Continuous Flow",
+   "Oxidation",
+   "Scale-up"
+  ],
+  "relevance_score": 51,
+  "affiliations": [
+   "Universidade Federal do Paraná"
+  ],
+  "added": "2026-12-19"
+ },
+ {
   "id": "160384f6a05ad0b7",
   "title": "Recent Developments in Green Chemistry for Drug Synthesis",
   "authors": [
@@ -55,6 +122,65 @@
    "University of Development Alternative"
   ],
   "added": "2026-12-16"
+ },
+ {
+  "id": "15b439aaab28969f",
+  "title": "Case Study of the Continuous Flow Synthesis of Pharmaceutically Relevant Asymmetric Pyrazolyl Aryl Ureas",
+  "authors": [
+   "Paolo Zardi",
+   "Francesco de Toni",
+   "Chiara Chiessi",
+   "Sara Lenzu",
+   "Francesco Tassinari",
+   "Gigliola Lusvardi",
+   "Francesco Faglioni",
+   "Alfonso Zambon"
+  ],
+  "journal": "Molecules",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "published": "2026-12-18",
+  "year": 2026,
+  "doi": "10.3390/molecules31244682",
+  "url": "https://doi.org/10.3390/molecules31244682",
+  "source": "openalex",
+  "categories": [
+   "Continuous Flow Synthesis"
+  ],
+  "tags": [
+   "Continuous Flow",
+   "Flow Synthesis",
+   "Residence Time"
+  ],
+  "relevance_score": 72,
+  "affiliations": [
+   "University of Modena and Reggio Emilia"
+  ],
+  "added": "2026-12-19"
+ },
+ {
+  "id": "0771b23621c203a4",
+  "title": "Exact Carry-Chain Telescoping in Speculative Approximate Adders: Universal MED Floor, Closed-Form MSE, and Optimal Non-Uniform Partitioning",
+  "authors": [
+   "I-Wei Tseng"
+  ],
+  "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+  "publisher": "European Organization for Nuclear Research",
+  "published": "2026-12-18",
+  "year": 2026,
+  "doi": "10.5281/zenodo.25373225",
+  "url": "https://doi.org/10.5281/zenodo.25373225",
+  "source": "openalex",
+  "categories": [
+   "Multistep & Telescoped Synthesis",
+   "Self-Optimization & Machine Learning"
+  ],
+  "tags": [
+   "Machine Learning",
+   "Telescoping"
+  ],
+  "relevance_score": 51,
+  "affiliations": [],
+  "added": "2026-12-19"
  },
  {
   "id": "ebb7956505207394",
@@ -125,6 +251,36 @@
    "Umm al-Qura University"
   ],
   "added": "2026-12-18"
+ },
+ {
+  "id": "a3a7195a1b955fc7",
+  "title": "Nanozymes for catalytic water remediation: Mechanisms, environmental applications, sustainability and scale-up challenges.",
+  "authors": [
+   "Thamarai Packiyam",
+   "Karishma Suresh",
+   "Kamalesh Raja",
+   "Saravanan Anbalagan",
+   "Yaashikaa Ponnambalam Ragini",
+   "Vickram Agaram Sundaram",
+   "Anbarasu Krishnan"
+  ],
+  "journal": "Advances in colloid and interface science",
+  "publisher": "",
+  "published": "2026-12-17",
+  "year": 2026,
+  "doi": "10.1016/j.cis.2026.104131",
+  "url": "https://doi.org/10.1016/j.cis.2026.104131",
+  "source": "pubmed",
+  "categories": [
+   "Scale-up & Numbering-up"
+  ],
+  "tags": [
+   "Continuous Flow",
+   "Scale-up"
+  ],
+  "relevance_score": 45,
+  "affiliations": [],
+  "added": "2026-12-19"
  },
  {
   "id": "60ea615fd30805a6",
@@ -2249,6 +2405,35 @@
   "relevance_score": 52,
   "affiliations": [],
   "added": "2026-12-09"
+ },
+ {
+  "id": "518f0f1c53a635cd",
+  "title": "Removal of gaseous toluene via ultrasonic atomization of a Fenton solution.",
+  "authors": [
+   "Kaito Yokose",
+   "Kazumi Yashima",
+   "Hokuto Ito",
+   "Yuta Kurotsuchi",
+   "Kazuhiko Sekiguchi"
+  ],
+  "journal": "Ultrasonics sonochemistry",
+  "publisher": "",
+  "published": "2026-12-08",
+  "year": 2026,
+  "doi": "10.1016/j.ultsonch.2026.108194",
+  "url": "https://doi.org/10.1016/j.ultsonch.2026.108194",
+  "source": "pubmed",
+  "categories": [
+   "Gas-Liquid & Multiphase Flow"
+  ],
+  "tags": [
+   "Continuous Flow",
+   "Flow Rate",
+   "Gas-Liquid"
+  ],
+  "relevance_score": 57,
+  "affiliations": [],
+  "added": "2026-12-19"
  },
  {
   "id": "4ae4c167a6725c85",
