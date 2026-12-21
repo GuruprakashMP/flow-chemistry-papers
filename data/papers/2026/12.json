@@ -51,6 +51,169 @@
   "added": "2026-12-20"
  },
  {
+  "id": "a8eb2501ef41e211",
+  "title": "Relay Catalysis on Zeolite-Confined Rh1In5 Clusters Enables the Direct Synthesis of Methylamines from CO2, H2, and NH3.",
+  "authors": [
+   "Hui Chen",
+   "Lei Zeng",
+   "Hang Yang",
+   "Jiarong Li",
+   "Dandan Song",
+   "Haohan Fan",
+   "Xinping Tian",
+   "Ruoou Yang",
+   "Fanfei Sun",
+   "Zhongqin Dai",
+   "Kang Cheng",
+   "Qinghong Zhang",
+   "Gang Fu",
+   "Ye Wang"
+  ],
+  "journal": "Journal of the American Chemical Society",
+  "publisher": "",
+  "published": "2026-12-21",
+  "year": 2026,
+  "doi": "10.1021/jacs.6c20393",
+  "url": "https://doi.org/10.1021/jacs.6c20393",
+  "source": "pubmed",
+  "categories": [
+   "Catalysis in Flow",
+   "Process Intensification"
+  ],
+  "tags": [
+   "Continuous Flow",
+   "Hydrogenation",
+   "Productivity"
+  ],
+  "relevance_score": 54,
+  "affiliations": [],
+  "added": "2026-12-21"
+ },
+ {
+  "id": "1115c46f34965539",
+  "title": "Visible-Light-Induced Thiolation of Unactivated C(sp3)-H Bonds with Thioacids.",
+  "authors": [
+   "Wenjing Li",
+   "Qiuyi Ren",
+   "Bing Zhang",
+   "Bingzhang Zhao",
+   "Lingling Liang",
+   "Jiayi Zong",
+   "Shun Li"
+  ],
+  "journal": "The Journal of organic chemistry",
+  "publisher": "",
+  "published": "2026-12-21",
+  "year": 2026,
+  "doi": "10.1021/acs.joc.6c02378",
+  "url": "https://doi.org/10.1021/acs.joc.6c02378",
+  "source": "pubmed",
+  "categories": [
+   "Continuous Flow Synthesis"
+  ],
+  "tags": [
+   "Continuous Flow"
+  ],
+  "relevance_score": 42,
+  "affiliations": [],
+  "added": "2026-12-21"
+ },
+ {
+  "id": "0f31a65f8cb966dc",
+  "title": "Incorporating Knowledge of Polymer Chemistry into Multi-Objective Optimization of Polymerizations in Continuous Flow",
+  "authors": [
+   "Glenn K. K. Clothier",
+   "Kiarash Farajzadehahary",
+   "Alexandre Wodrinski",
+   "Barbara Lonetti",
+   "Nicholas Ballard",
+   "Simon Harrisson"
+  ],
+  "journal": "ACS Polymers Au",
+  "publisher": "American Chemical Society",
+  "published": "2026-12-20",
+  "year": 2026,
+  "doi": "10.1021/acspolymersau.6c00224",
+  "url": "https://doi.org/10.1021/acspolymersau.6c00224",
+  "source": "openalex",
+  "categories": [
+   "Self-Optimization & Machine Learning",
+   "Modeling & Kinetics"
+  ],
+  "tags": [
+   "Bayesian Optimization",
+   "Continuous Flow",
+   "Kinetic Modeling"
+  ],
+  "relevance_score": 55,
+  "affiliations": [
+   "Université de Bordeaux",
+   "University of the Basque Country",
+   "Université de Toulouse",
+   "Ikerbasque"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "id": "097d80462b7a847d",
+  "title": "Radiation‐Responsive Gaseogenic Coacervates as Artificial Organelles for H 2 S/NO Synergistic Radiosensitization",
+  "authors": [
+   "Yuqing Qiao",
+   "Lixia Liu",
+   "Ruotong Deng",
+   "Yiwenyu Wang",
+   "Wei Cao"
+  ],
+  "journal": "Angewandte Chemie International Edition",
+  "publisher": "Wiley",
+  "published": "2026-12-20",
+  "year": 2026,
+  "doi": "10.1002/anie.7929415",
+  "url": "https://doi.org/10.1002/anie.7929415",
+  "source": "openalex",
+  "categories": [
+   "Microreactors & Microfluidics"
+  ],
+  "tags": [
+   "Microreactor"
+  ],
+  "relevance_score": 42,
+  "affiliations": [
+   "Beijing Normal University"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "id": "796357cd87016605",
+  "title": "Chapter 5: Innovative Chemical Processes and Sustainable Materials for Advanced Engineering Technologies",
+  "authors": [
+   "S. Mehataj Begum S"
+  ],
+  "journal": "",
+  "publisher": "",
+  "published": "2026-12-19",
+  "year": 2026,
+  "doi": "10.68141/pnb7hm45",
+  "url": "https://doi.org/10.68141/pnb7hm45",
+  "source": "openalex",
+  "categories": [
+   "In-line Analysis & PAT",
+   "Process Intensification",
+   "Biocatalysis & Enzymatic Flow",
+   "Scale-up & Numbering-up"
+  ],
+  "tags": [
+   "Biocatalysis",
+   "Continuous Flow",
+   "PAT",
+   "Process Intensification",
+   "Scale-up"
+  ],
+  "relevance_score": 72,
+  "affiliations": [],
+  "added": "2026-12-21"
+ },
+ {
   "id": "fa5b4d4fecb312ae",
   "title": "High-Fidelity Multiphysics Modeling of a Gas-Cooled Microreactor Within the MOOSE Ecosystem",
   "authors": [
@@ -3580,6 +3743,31 @@
   "added": "2026-12-04"
  },
  {
+  "id": "b850c6debbe4d259",
+  "title": "Process Intensification of biodiesel production from waste cooking oil using a continuous two-stage microreactor route",
+  "authors": [
+   "Omar Elabd"
+  ],
+  "journal": "INSTAL",
+  "publisher": "Czestochowa University of Technology",
+  "published": "2026-12-01",
+  "year": 2026,
+  "doi": "10.17512/instal.2026.12.08",
+  "url": "https://doi.org/10.17512/instal.2026.12.08",
+  "source": "crossref",
+  "categories": [
+   "Microreactors & Microfluidics",
+   "Process Intensification"
+  ],
+  "tags": [
+   "Microreactor",
+   "Process Intensification"
+  ],
+  "relevance_score": 55,
+  "affiliations": [],
+  "added": "2026-12-21"
+ },
+ {
   "id": "b58a6b1a4e7696c1",
   "title": "Size-selective SAW acoustofluidic microchip for separating MCF-7 tumor-cell models from cellulose-nanofiber suspensions",
   "authors": [
@@ -4059,6 +4247,39 @@
   "relevance_score": 46,
   "affiliations": [],
   "added": "2026-12-04"
+ },
+ {
+  "id": "643748ea19ca6b48",
+  "title": "Regional microenvironment regulation enhances the formation and stability of aerobic granular sludge in a continuous-flow reactor.",
+  "authors": [
+   "Xiaoyu Zhang",
+   "Kuan Pan",
+   "Xiaoyu Cheng",
+   "Hongbo Feng",
+   "Jiashu Dai",
+   "Haifeng Wang",
+   "Guoqi Yan",
+   "Lili Zhang",
+   "Jun Li"
+  ],
+  "journal": "Water research",
+  "publisher": "",
+  "published": "2026-12-01",
+  "year": 2026,
+  "doi": "10.1016/j.watres.2026.127451",
+  "url": "https://doi.org/10.1016/j.watres.2026.127451",
+  "source": "pubmed",
+  "categories": [
+   "Reactor Engineering & Design"
+  ],
+  "tags": [
+   "Continuous Flow",
+   "Flow Reactor",
+   "Oxidation"
+  ],
+  "relevance_score": 63,
+  "affiliations": [],
+  "added": "2026-12-21"
  },
  {
   "id": "5d57be3b4c3550b9",
