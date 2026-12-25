@@ -51,6 +51,78 @@
   "added": "2026-12-20"
  },
  {
+  "id": "a85f87f96b0dcbff",
+  "title": "From Enzyme Activity to Synthetic Utility: Automated Product-Resolved Biocatalyst Screening in Flow",
+  "authors": [
+   "Sanjay Lama",
+   "Simon Schmidt",
+   "Hannes Westphal",
+   "Rico Warias",
+   "Joscha Meiers",
+   "Ru Zhang",
+   "Jelena Simic",
+   "Jasmina Nikodinović-Runić",
+   "Detlev Belder",
+   "Tanja Gulder"
+  ],
+  "journal": "ChemRxiv",
+  "publisher": "",
+  "published": "2026-12-24",
+  "year": 2026,
+  "doi": "10.26434/chemrxiv.15014853/v1",
+  "url": "https://doi.org/10.26434/chemrxiv.15014853/v1",
+  "source": "openalex",
+  "categories": [
+   "Microreactors & Microfluidics",
+   "Biocatalysis & Enzymatic Flow",
+   "Continuous Manufacturing & Pharma",
+   "Process Intensification"
+  ],
+  "tags": [
+   "Biocatalysis",
+   "Continuous Flow",
+   "Microreactor",
+   "Process Development",
+   "Productivity"
+  ],
+  "relevance_score": 76,
+  "affiliations": [
+   "Leipzig University",
+   "Saarland University",
+   "University of Belgrade",
+   "Institute of Molecular Genetics and Genetic Engineering",
+   "Helmholtz Centre for Infection Research"
+  ],
+  "added": "2026-12-25"
+ },
+ {
+  "id": "45c93c3bcc9bd81f",
+  "title": "Solvothermal/Hydrothermal Synthesis for Precision Control of Few-Nanometre-Sized Metal Oxide Crystals.",
+  "authors": [
+   "Akira Yoko",
+   "Tadafumi Adschiri",
+   "Richard I Walton",
+   "Cyril Aymonier"
+  ],
+  "journal": "Angewandte Chemie (International ed. in English)",
+  "publisher": "",
+  "published": "2026-12-24",
+  "year": 2026,
+  "doi": "10.1002/anie-26-24403",
+  "url": "https://doi.org/10.1002/anie-26-24403",
+  "source": "pubmed",
+  "categories": [
+   "Reactor Engineering & Design"
+  ],
+  "tags": [
+   "Continuous Flow",
+   "Flow Reactor"
+  ],
+  "relevance_score": 58,
+  "affiliations": [],
+  "added": "2026-12-25"
+ },
+ {
   "id": "dd21ad00bf95e926",
   "title": "Development of marula-based granular activated carbon for the treatment of emerging wastewater contaminants.",
   "authors": [
@@ -77,6 +149,41 @@
   "relevance_score": 42,
   "affiliations": [],
   "added": "2026-12-24"
+ },
+ {
+  "id": "c6402a3429b2bf43",
+  "title": "A Simple Atmospheric-Pressure Continuous-Flow Microwave Reactor for the Synthesis of a Leucettine L41 Derivative",
+  "authors": [
+   "Sreenivas Avula",
+   "Micky Daniel Tortorella",
+   "Stephen R. Wylie",
+   "Cléopatra Neagoie"
+  ],
+  "journal": "Current Microwave Chemistry",
+  "publisher": "Bentham Science Publishers",
+  "published": "2026-12-23",
+  "year": 2026,
+  "doi": "10.2174/0122133356510838261204064345",
+  "url": "https://doi.org/10.2174/0122133356510838261204064345",
+  "source": "openalex",
+  "categories": [
+   "Reactor Engineering & Design",
+   "Scale-up & Numbering-up",
+   "Microreactors & Microfluidics"
+  ],
+  "tags": [
+   "Continuous Flow",
+   "Flow Reactor",
+   "Laminar Flow",
+   "Residence Time",
+   "Scale-up"
+  ],
+  "relevance_score": 83,
+  "affiliations": [
+   "Chinese Academy of Sciences",
+   "Liverpool John Moores University"
+  ],
+  "added": "2026-12-25"
  },
  {
   "id": "c44b598278d50e78",
@@ -393,6 +500,36 @@
    "Harvard University"
   ],
   "added": "2026-12-23"
+ },
+ {
+  "id": "3812e6e983fa1ac5",
+  "title": "Simultaneous removal of residual antibiotics and conversion of organic nitrogen in swine wastewater by 8Mn7Ce3Co5Ox/Al2O3 catalyzed ozonation: Performance and mechanisms.",
+  "authors": [
+   "Yanchun Xiao",
+   "Jing Huang",
+   "Xiuxiang Ke",
+   "Xuefang Guan",
+   "Shaoying Guo",
+   "Ruilai Liu",
+   "Hongna Li"
+  ],
+  "journal": "Journal of hazardous materials",
+  "publisher": "",
+  "published": "2026-12-22",
+  "year": 2026,
+  "doi": "10.1016/j.jhazmat.2026.144591",
+  "url": "https://doi.org/10.1016/j.jhazmat.2026.144591",
+  "source": "pubmed",
+  "categories": [
+   "Flow Photochemistry"
+  ],
+  "tags": [
+   "Continuous Flow",
+   "Singlet Oxygen"
+  ],
+  "relevance_score": 42,
+  "affiliations": [],
+  "added": "2026-12-25"
  },
  {
   "id": "a8eb2501ef41e211",
@@ -1617,6 +1754,36 @@
   "added": "2026-12-16"
  },
  {
+  "id": "146651c11a9f61a5",
+  "title": "Ternary Activated Carbon/ZnO-Reduced Graphene Oxide Nanocomposite Electrodes for Continuous-Flow Capacitive Deionization of Brackish Water.",
+  "authors": [
+   "Martín Colán",
+   "Carlos Gamarra",
+   "Rutherford Machuca",
+   "Rivalino Guzmán",
+   "Guillermo Carrone",
+   "Roberto Candal",
+   "Juan Rodriguez",
+   "Luis Sanchez"
+  ],
+  "journal": "Nanomaterials (Basel, Switzerland)",
+  "publisher": "",
+  "published": "2026-12-15",
+  "year": 2026,
+  "doi": "10.3390/nano16241654",
+  "url": "https://doi.org/10.3390/nano16241654",
+  "source": "pubmed",
+  "categories": [
+   "Continuous Flow Synthesis"
+  ],
+  "tags": [
+   "Continuous Flow"
+  ],
+  "relevance_score": 40,
+  "affiliations": [],
+  "added": "2026-12-25"
+ },
+ {
   "id": "116c59378d5721f2",
   "title": "Telescoping Photochemical Trifluoromethylation and Asymmetric Transfer Hydrogenation for Synthesis of Chiral β-Trifluoromethyl Alcohols",
   "authors": [
@@ -2422,6 +2589,34 @@
   "relevance_score": 42,
   "affiliations": [],
   "added": "2026-12-12"
+ },
+ {
+  "id": "2347b41c7b0e4ab8",
+  "title": "From Contaminant Removal to Practical Implementation: Environmental Performance of Fe-Containing Binary Layered Hydroxides in Water Treatment.",
+  "authors": [
+   "Alua Alikeyeva",
+   "Kairzhan Shalmagambetov",
+   "Nurbolat Kudaibergenov",
+   "Anar Zhapekova"
+  ],
+  "journal": "Nanomaterials (Basel, Switzerland)",
+  "publisher": "",
+  "published": "2026-12-11",
+  "year": 2026,
+  "doi": "10.3390/nano16241638",
+  "url": "https://doi.org/10.3390/nano16241638",
+  "source": "pubmed",
+  "categories": [
+   "Scale-up & Numbering-up"
+  ],
+  "tags": [
+   "Continuous Flow",
+   "Oxidation",
+   "Scale-up"
+  ],
+  "relevance_score": 45,
+  "affiliations": [],
+  "added": "2026-12-25"
  },
  {
   "id": "184164d122935a4d",
@@ -3536,6 +3731,36 @@
   "relevance_score": 46,
   "affiliations": [],
   "added": "2026-12-05"
+ },
+ {
+  "id": "c8a915b50eeb02ba",
+  "title": "Trichloroethylene Transformation and Dechlorination by Leptoxyphium fumago and Curvularia suttoniae in Liquid Cultures and Recycled-Glass-Supported Batch Reactors.",
+  "authors": [
+   "Gerardo Aguilar",
+   "Emily Greco",
+   "Sali Khair Biek",
+   "Justin G Morrissy",
+   "Julie A Besedin",
+   "Leadin S Khudur",
+   "Andrew S Ball"
+  ],
+  "journal": "Journal of fungi (Basel, Switzerland)",
+  "publisher": "",
+  "published": "2026-12-04",
+  "year": 2026,
+  "doi": "10.3390/jof12120925",
+  "url": "https://doi.org/10.3390/jof12120925",
+  "source": "pubmed",
+  "categories": [
+   "Catalysis in Flow"
+  ],
+  "tags": [
+   "Continuous Flow",
+   "Packed Bed"
+  ],
+  "relevance_score": 45,
+  "affiliations": [],
+  "added": "2026-12-25"
  },
  {
   "id": "a0f2097e122cd57f",
