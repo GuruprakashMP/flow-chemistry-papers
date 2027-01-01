@@ -1,5 +1,101 @@
 [
  {
+  "id": "a9890f71a93f004f",
+  "title": "Electrochemical Cycloadditions and Rearrangements: Reactive-Intermediate Control, Redox Design, and Skeletal Editing",
+  "authors": [
+   "Jing Qi",
+   "Yifan Chen",
+   "Hwee Ting Ang",
+   "Zhen-Hua Wang",
+   "Tian-Sheng Mei",
+   "Jie Wu"
+  ],
+  "journal": "Chemical Reviews",
+  "publisher": "American Chemical Society",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "10.1021/acs.chemrev.6c00728",
+  "url": "https://doi.org/10.1021/acs.chemrev.6c00728",
+  "source": "openalex",
+  "categories": [
+   "Reactor Engineering & Design",
+   "Process Intensification"
+  ],
+  "tags": [
+   "Flow Reactor",
+   "Throughput"
+  ],
+  "relevance_score": 48,
+  "affiliations": [
+   "Anhui Agricultural University",
+   "University of Chinese Academy of Sciences",
+   "National University of Singapore",
+   "Yan'an University",
+   "Suzhou Research Institute"
+  ],
+  "added": "2027-01-01"
+ },
+ {
+  "id": "753f0bb0dfdaa60b",
+  "title": "MXene-based composites for aqueous metal and radionuclide removal: a critical review of capacity claims, interfacial mechanisms, stability, and end-of-life management",
+  "authors": [
+   "Sivalingam Gopi",
+   "Kyusik Yun"
+  ],
+  "journal": "Frontiers in Chemistry",
+  "publisher": "Frontiers Media",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "10.3389/fchem.2026.2059383",
+  "url": "https://doi.org/10.3389/fchem.2026.2059383",
+  "source": "openalex",
+  "categories": [
+   "Continuous Flow Synthesis"
+  ],
+  "tags": [
+   "Continuous Flow",
+   "Oxidation"
+  ],
+  "relevance_score": 45,
+  "affiliations": [
+   "Gachon University"
+  ],
+  "added": "2027-01-01"
+ },
+ {
+  "id": "5a4d2cc2f2d3b6d7",
+  "title": "Computational fluid dynamics analysis of flow-through cell geometry and sample holder design in non-compendial USP 4-type dissolution apparatuses.",
+  "authors": [
+   "Isar Charmchi",
+   "Alok Ranjan",
+   "Claudia Garcia Revuelto",
+   "Niloofar Moazami Goudarzi",
+   "Matthieu N Boone",
+   "Ashish Kumar"
+  ],
+  "journal": "International journal of pharmaceutics",
+  "publisher": "",
+  "published": "2026-12-31",
+  "year": 2026,
+  "doi": "10.1016/j.ijpharm.2026.127832",
+  "url": "https://doi.org/10.1016/j.ijpharm.2026.127832",
+  "source": "pubmed",
+  "categories": [
+   "Reactor Engineering & Design"
+  ],
+  "tags": [
+   "CSTR",
+   "Continuous Flow",
+   "Flow Reactor",
+   "Plug-Flow Reactor",
+   "RTD",
+   "Residence Time"
+  ],
+  "relevance_score": 87,
+  "affiliations": [],
+  "added": "2027-01-01"
+ },
+ {
   "id": "e4d31ead102b5655",
   "title": "Experimental data for microfluidic synthesis of ceria-supported multimetallic catalysts with integrated in-line UV-vis screening of catalytic activity",
   "authors": [
@@ -131,6 +227,36 @@
    "Karpagam Academy of Higher Education"
   ],
   "added": "2026-12-31"
+ },
+ {
+  "id": "77068090a03b190d",
+  "title": "A Facile and Scalable Synthesis and Purification of IKZF2 Degrader NVP-DKY709",
+  "authors": [
+   "Wenyan Ma",
+   "Wanshan Yan",
+   "Minglei Li"
+  ],
+  "journal": "Current Organic Synthesis",
+  "publisher": "Bentham Science Publishers",
+  "published": "2026-12-30",
+  "year": 2026,
+  "doi": "10.2174/0115701794531798261214190622",
+  "url": "https://doi.org/10.2174/0115701794531798261214190622",
+  "source": "openalex",
+  "categories": [
+   "Catalysis in Flow",
+   "Scale-up & Numbering-up"
+  ],
+  "tags": [
+   "Continuous Flow",
+   "Hydrogenation",
+   "Scale-up"
+  ],
+  "relevance_score": 54,
+  "affiliations": [
+   "Shandong First Medical University"
+  ],
+  "added": "2027-01-01"
  },
  {
   "id": "6da6f09b08f4b64d",
@@ -546,6 +672,42 @@
   "relevance_score": 66,
   "affiliations": [],
   "added": "2026-12-30"
+ },
+ {
+  "id": "ddae7af253f81935",
+  "title": "Coupled modelling of ozone micro/nanobubble generation and enhanced mass transfer for efficient pollutant oxidation.",
+  "authors": [
+   "Chunhui Wang",
+   "Yaoyi Zhang",
+   "Bokai Li",
+   "Chenfei Zhang",
+   "Chunrong Wang",
+   "Pin Hou",
+   "Ridha Djellabi",
+   "Jianbing Wang"
+  ],
+  "journal": "Water research",
+  "publisher": "",
+  "published": "2026-12-28",
+  "year": 2026,
+  "doi": "10.1016/j.watres.2026.127623",
+  "url": "https://doi.org/10.1016/j.watres.2026.127623",
+  "source": "pubmed",
+  "categories": [
+   "Reactor Engineering & Design",
+   "Gas-Liquid & Multiphase Flow",
+   "Modeling & Kinetics"
+  ],
+  "tags": [
+   "Continuous Flow",
+   "Flow Reactor",
+   "Gas-Liquid",
+   "Oxidation",
+   "Reaction Kinetics"
+  ],
+  "relevance_score": 73,
+  "affiliations": [],
+  "added": "2027-01-01"
  },
  {
   "id": "dcf584ac41b54724",
